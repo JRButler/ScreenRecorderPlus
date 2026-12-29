@@ -22,7 +22,13 @@ your sound settings. ScreenRecorderPlus just records it.
 | **Resolution** | Native, or capped at 4K, 1080p, 720p or 480p. It never scales up. |
 | **GIF** | A window or region straight to an animated GIF, up to 800 pixels and 15 seconds. |
 
-Press **⌘⇧R** from any app to start and stop.
+Everything is in one menu, behind the circle in the menu bar:
+
+<img src="menu.png" width="253" alt="The ScreenRecorderPlus menu: Start Recording, Capture, Output, Resolution, Audio, Video Codec, Audio Codec, Frame Rate, Show Cursor, Reveal Last Recording, Preferences and Quit">
+
+Press **⌘⇧R** from any app to start and stop. Your choices are remembered, so
+most of the time that is all you need. **Output** switches between a movie and a
+GIF, and **Reveal Last Recording** shows the newest file in Finder.
 
 It doesn't edit, stream or upload, and it has no webcam overlay. Press record,
 get a file.
