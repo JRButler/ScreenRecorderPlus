@@ -8,9 +8,6 @@ The Mac's built-in recorder only hears the microphone. Capturing what the Mac
 itself is playing usually means installing a virtual audio driver and rewiring
 your sound settings. ScreenRecorderPlus just records it.
 
-> **The first public download, version 1.2, is on its way.** Until it appears
-> under [Releases](../../releases), there is nothing to install yet.
-
 ## What it does
 
 | | |
